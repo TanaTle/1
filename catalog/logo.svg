@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 180" role="img" aria-labelledby="title desc">
+  <title id="title">วาสนาสมุนไพร</title>
+  <desc id="desc">โลโก้ร้านวาสนาสมุนไพร โทนเขียวทองพร้อมสัญลักษณ์ใบสมุนไพร</desc>
+  <defs>
+    <linearGradient id="leaf" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0" stop-color="#2f8f57"/>
+      <stop offset="1" stop-color="#0f5f3b"/>
+    </linearGradient>
+    <linearGradient id="gold" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0" stop-color="#ffe08a"/>
+      <stop offset="1" stop-color="#d88a18"/>
+    </linearGradient>
+  </defs>
+  <rect width="680" height="180" rx="0" fill="#fffdf6"/>
+  <circle cx="86" cy="90" r="64" fill="#0f5f3b"/>
+  <circle cx="86" cy="90" r="51" fill="none" stroke="#f6c64a" stroke-width="6"/>
+  <path d="M79 122c-7-39 9-70 44-84 8 31-3 60-44 84Z" fill="url(#gold)"/>
+  <path d="M82 119c-29-19-38-48-22-82 25 20 34 49 22 82Z" fill="#dff2dd"/>
+  <path d="M82 120c7-31 21-53 41-80" fill="none" stroke="#0f5f3b" stroke-width="5" stroke-linecap="round"/>
+  <text x="174" y="78" fill="#0b3d2b" font-size="50" font-family="Tahoma, 'Noto Sans Thai', sans-serif" font-weight="800">วาสนาสมุนไพร</text>
+  <text x="176" y="121" fill="#9a5b12" font-size="23" font-family="Tahoma, 'Noto Sans Thai', sans-serif" font-weight="600">ยาหม่อง น้ำมันเหลือง ลูกประคบ และสมุนไพรไทย</text>
+  <path d="M176 140h315" stroke="#f1bd45" stroke-width="5" stroke-linecap="round"/>
+</svg>

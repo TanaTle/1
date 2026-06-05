@@ -1,0 +1,1544 @@
+<!doctype html>
+<html lang="th">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>วาสนาสมุนไพร | ร้านสมุนไพรออนไลน์</title>
+  <meta name="description" content="วาสนาสมุนไพร ร้านสมุนไพรออนไลน์ รวมยาหม่อง น้ำมันเหลือง ยาดม ลูกประคบ และสินค้าไทยเพื่อดูแลคนในบ้าน">
+  <link rel="icon" href="assets/logo.svg" type="image/svg+xml">
+  <style>
+    :root {
+      --leaf-900: #073624;
+      --leaf-800: #0b4b31;
+      --leaf-700: #0f5f3b;
+      --leaf-500: #2e8a55;
+      --mint-100: #e4f3e5;
+      --gold-500: #f3b63e;
+      --gold-600: #d88916;
+      --clay-600: #b85136;
+      --berry-600: #9b2f41;
+      --paper: #fffdf6;
+      --wash: #f3f7ef;
+      --ink: #17251c;
+      --muted: #66736d;
+      --line: #dbe6d9;
+      --white: #ffffff;
+      --shadow: 0 16px 40px rgba(12, 48, 30, 0.14);
+      --radius: 8px;
+      --header-h: 76px;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      margin: 0;
+      color: var(--ink);
+      background: var(--paper);
+      font-family: Tahoma, "Noto Sans Thai", "Leelawadee UI", Arial, sans-serif;
+      line-height: 1.5;
+    }
+
+    button,
+    input,
+    select,
+    textarea {
+      font: inherit;
+    }
+
+    button {
+      cursor: pointer;
+    }
+
+    img {
+      max-width: 100%;
+      display: block;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    .top-strip {
+      min-height: 38px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 18px;
+      padding: 7px 18px;
+      color: #fff8df;
+      background: var(--leaf-900);
+      font-size: 0.9rem;
+      font-weight: 700;
+      text-align: center;
+    }
+
+    .top-strip strong {
+      color: var(--gold-500);
+    }
+
+    .site-header {
+      position: sticky;
+      top: 0;
+      z-index: 30;
+      height: var(--header-h);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 20px;
+      padding: 12px clamp(16px, 4vw, 56px);
+      border-bottom: 1px solid rgba(219, 230, 217, 0.85);
+      background: rgba(255, 253, 246, 0.94);
+      backdrop-filter: blur(14px);
+    }
+
+    .brand {
+      display: inline-flex;
+      align-items: center;
+      min-width: 0;
+      gap: 12px;
+    }
+
+    .brand img {
+      width: min(240px, 48vw);
+      height: 54px;
+      object-fit: contain;
+      object-position: left center;
+    }
+
+    .main-nav {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      color: var(--leaf-900);
+      font-weight: 800;
+      white-space: nowrap;
+    }
+
+    .main-nav a {
+      min-height: 42px;
+      display: inline-flex;
+      align-items: center;
+      padding: 0 12px;
+      border-radius: 999px;
+    }
+
+    .main-nav a:hover {
+      background: var(--mint-100);
+    }
+
+    .cart-top-button {
+      min-width: 104px;
+      min-height: 42px;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      border: 0;
+      border-radius: 999px;
+      color: var(--white);
+      background: var(--leaf-700);
+      box-shadow: 0 10px 22px rgba(15, 95, 59, 0.24);
+      font-weight: 900;
+    }
+
+    .cart-top-button svg {
+      width: 20px;
+      height: 20px;
+      stroke-width: 2.4;
+    }
+
+    .cart-count {
+      min-width: 26px;
+      height: 26px;
+      display: inline-grid;
+      place-items: center;
+      border-radius: 999px;
+      color: var(--leaf-900);
+      background: var(--gold-500);
+      font-size: 0.86rem;
+      line-height: 1;
+    }
+
+    .hero {
+      min-height: clamp(500px, 66vh, 660px);
+      display: grid;
+      align-items: end;
+      padding: clamp(76px, 10vh, 130px) clamp(18px, 5vw, 72px) 42px;
+      color: var(--white);
+      background:
+        linear-gradient(90deg, rgba(5, 34, 21, 0.92), rgba(5, 34, 21, 0.72) 38%, rgba(5, 34, 21, 0.2) 76%),
+        url("assets/hero-store.jpg") center / cover no-repeat;
+    }
+
+    .hero-inner {
+      width: min(1160px, 100%);
+      margin: 0 auto;
+    }
+
+    .kicker {
+      margin: 0 0 10px;
+      color: #ffe6a2;
+      font-size: clamp(0.95rem, 2vw, 1.08rem);
+      font-weight: 900;
+      letter-spacing: 0;
+    }
+
+    .hero h1 {
+      max-width: 720px;
+      margin: 0;
+      font-size: clamp(3rem, 8vw, 6.5rem);
+      line-height: 0.98;
+      letter-spacing: 0;
+      text-wrap: balance;
+    }
+
+    .hero-copy {
+      max-width: 640px;
+      margin: 18px 0 0;
+      color: #fff8e7;
+      font-size: clamp(1.05rem, 2.4vw, 1.45rem);
+      font-weight: 700;
+    }
+
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 12px;
+      margin-top: 28px;
+    }
+
+    .button {
+      min-height: 48px;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 9px;
+      padding: 0 18px;
+      border: 0;
+      border-radius: 999px;
+      font-weight: 900;
+      line-height: 1;
+    }
+
+    .button svg {
+      width: 20px;
+      height: 20px;
+      stroke-width: 2.4;
+    }
+
+    .button-primary {
+      color: var(--leaf-900);
+      background: var(--gold-500);
+      box-shadow: 0 18px 34px rgba(243, 182, 62, 0.3);
+    }
+
+    .button-secondary {
+      color: var(--white);
+      background: rgba(255, 255, 255, 0.14);
+      border: 1px solid rgba(255, 255, 255, 0.38);
+    }
+
+    .hero-badges {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-top: 32px;
+    }
+
+    .hero-badges span {
+      display: inline-flex;
+      min-height: 38px;
+      align-items: center;
+      border: 1px solid rgba(255, 255, 255, 0.28);
+      border-radius: 999px;
+      padding: 0 14px;
+      color: #fffbe9;
+      background: rgba(4, 43, 27, 0.4);
+      font-size: 0.95rem;
+      font-weight: 800;
+    }
+
+    .quick-band {
+      border-bottom: 1px solid var(--line);
+      background: var(--wash);
+    }
+
+    .quick-inner {
+      width: min(1160px, calc(100% - 32px));
+      margin: 0 auto;
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 1px;
+      overflow: hidden;
+      border-inline: 1px solid var(--line);
+      background: var(--line);
+    }
+
+    .quick-item {
+      min-height: 118px;
+      display: grid;
+      align-content: center;
+      gap: 6px;
+      padding: 18px;
+      background: var(--paper);
+    }
+
+    .quick-item b {
+      color: var(--leaf-900);
+      font-size: 1.08rem;
+    }
+
+    .quick-item span {
+      color: var(--muted);
+      font-size: 0.92rem;
+      font-weight: 700;
+    }
+
+    .section {
+      width: min(1160px, calc(100% - 32px));
+      margin: 0 auto;
+      padding: clamp(46px, 7vw, 74px) 0;
+    }
+
+    .section-head {
+      display: flex;
+      align-items: end;
+      justify-content: space-between;
+      gap: 18px;
+      margin-bottom: 22px;
+    }
+
+    .section-eyebrow {
+      margin: 0 0 6px;
+      color: var(--clay-600);
+      font-weight: 900;
+    }
+
+    .section h2 {
+      margin: 0;
+      color: var(--leaf-900);
+      font-size: clamp(1.7rem, 4vw, 3rem);
+      line-height: 1.08;
+      letter-spacing: 0;
+    }
+
+    .source-pill {
+      display: inline-flex;
+      min-height: 38px;
+      align-items: center;
+      white-space: nowrap;
+      border: 1px solid var(--line);
+      border-radius: 999px;
+      padding: 0 14px;
+      color: var(--leaf-800);
+      background: var(--white);
+      font-weight: 900;
+    }
+
+    .window-band {
+      background: #f8faf2;
+      border-block: 1px solid var(--line);
+    }
+
+    .window-grid {
+      display: grid;
+      grid-template-columns: 1.2fr 0.9fr 0.9fr;
+      gap: 14px;
+    }
+
+    .store-window {
+      position: relative;
+      min-height: 270px;
+      overflow: hidden;
+      border: 1px solid var(--line);
+      border-radius: var(--radius);
+      background: var(--white);
+      box-shadow: 0 14px 28px rgba(12, 48, 30, 0.08);
+    }
+
+    .store-window img {
+      width: 100%;
+      height: 100%;
+      min-height: inherit;
+      object-fit: cover;
+    }
+
+    .store-window figcaption {
+      position: absolute;
+      left: 14px;
+      right: 14px;
+      bottom: 14px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      border-radius: var(--radius);
+      padding: 12px 14px;
+      color: var(--white);
+      background: rgba(7, 54, 36, 0.86);
+      font-weight: 900;
+    }
+
+    .store-window figcaption span {
+      color: #ffe7a8;
+      font-size: 0.92rem;
+    }
+
+    .shop-layout {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) 340px;
+      gap: 22px;
+      align-items: start;
+    }
+
+    .shop-toolbar {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) 190px;
+      gap: 12px;
+      margin-bottom: 14px;
+    }
+
+    .search-box {
+      min-height: 50px;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      border: 1px solid var(--line);
+      border-radius: 999px;
+      padding: 0 16px;
+      background: var(--white);
+    }
+
+    .search-box svg {
+      flex: 0 0 auto;
+      width: 20px;
+      height: 20px;
+      color: var(--leaf-700);
+      stroke-width: 2.3;
+    }
+
+    .search-box input {
+      width: 100%;
+      min-width: 0;
+      border: 0;
+      outline: 0;
+      background: transparent;
+      color: var(--ink);
+      font-weight: 800;
+    }
+
+    .sort-select {
+      min-height: 50px;
+      width: 100%;
+      border: 1px solid var(--line);
+      border-radius: 999px;
+      padding: 0 14px;
+      color: var(--leaf-900);
+      background: var(--white);
+      font-weight: 900;
+    }
+
+    .category-filters {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 18px;
+    }
+
+    .filter-chip {
+      min-height: 38px;
+      border: 1px solid var(--line);
+      border-radius: 999px;
+      padding: 0 12px;
+      color: var(--leaf-900);
+      background: var(--white);
+      font-weight: 900;
+    }
+
+    .filter-chip[aria-pressed="true"] {
+      border-color: var(--leaf-700);
+      color: var(--white);
+      background: var(--leaf-700);
+    }
+
+    .result-line {
+      margin: 0 0 14px;
+      color: var(--muted);
+      font-weight: 800;
+    }
+
+    .product-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+      gap: 14px;
+    }
+
+    .product-card {
+      display: grid;
+      grid-template-rows: auto 1fr auto;
+      min-height: 392px;
+      overflow: hidden;
+      border: 1px solid var(--line);
+      border-radius: var(--radius);
+      background: var(--white);
+      box-shadow: 0 10px 22px rgba(12, 48, 30, 0.06);
+      transition: transform 0.18s ease, box-shadow 0.18s ease, border-color 0.18s ease;
+    }
+
+    .product-card:hover {
+      transform: translateY(-2px);
+      border-color: rgba(15, 95, 59, 0.32);
+      box-shadow: var(--shadow);
+    }
+
+    .product-media {
+      position: relative;
+      display: grid;
+      place-items: center;
+      aspect-ratio: 1 / 0.78;
+      padding: 14px;
+      overflow: hidden;
+      background:
+        linear-gradient(145deg, #fbfff9, #eef7ed);
+      border-bottom: 1px solid var(--line);
+    }
+
+    .product-media img {
+      width: 100%;
+      height: 100%;
+      object-fit: contain;
+      mix-blend-mode: multiply;
+    }
+
+    .product-placeholder {
+      width: 100%;
+      height: 100%;
+      display: grid;
+      place-items: center;
+      text-align: center;
+      color: var(--leaf-900);
+      font-weight: 900;
+    }
+
+    .placeholder-mark {
+      width: 86px;
+      height: 86px;
+      display: grid;
+      place-items: center;
+      border: 4px solid var(--gold-500);
+      border-radius: 50%;
+      color: var(--leaf-700);
+      background: var(--paper);
+      font-size: 2rem;
+      line-height: 1;
+      box-shadow: 0 10px 20px rgba(12, 48, 30, 0.12);
+    }
+
+    .product-body {
+      display: grid;
+      align-content: start;
+      gap: 10px;
+      padding: 14px;
+    }
+
+    .category-tag {
+      width: fit-content;
+      max-width: 100%;
+      min-height: 28px;
+      display: inline-flex;
+      align-items: center;
+      border-radius: 999px;
+      padding: 0 10px;
+      color: var(--leaf-900);
+      background: var(--mint-100);
+      font-size: 0.82rem;
+      font-weight: 900;
+    }
+
+    .product-card h3 {
+      margin: 0;
+      color: var(--ink);
+      font-size: 1.04rem;
+      line-height: 1.32;
+      letter-spacing: 0;
+      overflow-wrap: anywhere;
+    }
+
+    .price-row {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: baseline;
+      gap: 8px;
+    }
+
+    .price {
+      color: var(--berry-600);
+      font-size: 1.45rem;
+      font-weight: 900;
+      line-height: 1;
+    }
+
+    .ask-price {
+      color: var(--clay-600);
+      font-size: 1.08rem;
+      font-weight: 900;
+    }
+
+    .pack-list {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+      min-height: 30px;
+    }
+
+    .pack-list span {
+      display: inline-flex;
+      min-height: 28px;
+      align-items: center;
+      border: 1px solid #f0d38a;
+      border-radius: 999px;
+      padding: 0 9px;
+      color: #72520e;
+      background: #fff8df;
+      font-size: 0.82rem;
+      font-weight: 900;
+    }
+
+    .product-actions {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 8px;
+      padding: 0 14px 14px;
+    }
+
+    .add-button {
+      min-height: 44px;
+      border: 0;
+      border-radius: var(--radius);
+      color: var(--white);
+      background: var(--leaf-700);
+      font-weight: 900;
+    }
+
+    .add-button:hover {
+      background: var(--leaf-800);
+    }
+
+    .order-panel {
+      position: sticky;
+      top: calc(var(--header-h) + 16px);
+      max-height: calc(100vh - var(--header-h) - 32px);
+      display: grid;
+      grid-template-rows: auto auto minmax(120px, 1fr) auto;
+      overflow: hidden;
+      border: 1px solid var(--line);
+      border-radius: var(--radius);
+      background: var(--white);
+      box-shadow: var(--shadow);
+    }
+
+    .order-head {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      padding: 16px;
+      border-bottom: 1px solid var(--line);
+      background: #f9fcf7;
+    }
+
+    .order-head h2 {
+      margin: 0;
+      color: var(--leaf-900);
+      font-size: 1.25rem;
+    }
+
+    .close-cart {
+      display: none;
+      width: 38px;
+      height: 38px;
+      place-items: center;
+      border: 1px solid var(--line);
+      border-radius: 50%;
+      background: var(--white);
+      color: var(--leaf-900);
+      font-weight: 900;
+    }
+
+    .customer-box,
+    .order-actions,
+    .cart-summary {
+      padding: 14px 16px;
+    }
+
+    .customer-box {
+      display: grid;
+      gap: 9px;
+      border-bottom: 1px solid var(--line);
+    }
+
+    .field {
+      display: grid;
+      gap: 5px;
+    }
+
+    .field span {
+      color: var(--leaf-900);
+      font-size: 0.85rem;
+      font-weight: 900;
+    }
+
+    .field input,
+    .field textarea {
+      width: 100%;
+      border: 1px solid var(--line);
+      border-radius: var(--radius);
+      padding: 10px 11px;
+      outline: 0;
+      color: var(--ink);
+      background: var(--paper);
+      font-weight: 700;
+    }
+
+    .field textarea {
+      min-height: 74px;
+      resize: vertical;
+    }
+
+    .cart-items {
+      overflow: auto;
+      padding: 6px 0;
+    }
+
+    .cart-item {
+      display: grid;
+      grid-template-columns: 1fr auto;
+      gap: 10px;
+      padding: 12px 16px;
+      border-bottom: 1px solid var(--line);
+    }
+
+    .cart-item h3 {
+      margin: 0 0 5px;
+      font-size: 0.94rem;
+      line-height: 1.25;
+      overflow-wrap: anywhere;
+    }
+
+    .cart-item small {
+      color: var(--muted);
+      font-weight: 800;
+    }
+
+    .qty-control {
+      display: grid;
+      grid-template-columns: 32px 34px 32px;
+      align-items: center;
+      overflow: hidden;
+      border: 1px solid var(--line);
+      border-radius: 999px;
+      background: var(--paper);
+    }
+
+    .qty-control button {
+      width: 32px;
+      height: 32px;
+      border: 0;
+      color: var(--leaf-900);
+      background: transparent;
+      font-weight: 900;
+    }
+
+    .qty-control span {
+      text-align: center;
+      font-weight: 900;
+    }
+
+    .empty-cart {
+      padding: 24px 16px;
+      color: var(--muted);
+      text-align: center;
+      font-weight: 800;
+    }
+
+    .cart-summary {
+      display: grid;
+      gap: 8px;
+      border-top: 1px solid var(--line);
+      background: #f9fcf7;
+    }
+
+    .summary-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      font-weight: 900;
+    }
+
+    .summary-row strong {
+      color: var(--berry-600);
+      font-size: 1.2rem;
+    }
+
+    .quote-note {
+      min-height: 28px;
+      margin: 0;
+      color: var(--clay-600);
+      font-size: 0.9rem;
+      font-weight: 800;
+    }
+
+    .order-actions {
+      display: grid;
+      gap: 9px;
+      border-top: 1px solid var(--line);
+    }
+
+    .copy-button {
+      min-height: 46px;
+      border: 0;
+      border-radius: var(--radius);
+      color: var(--leaf-900);
+      background: var(--gold-500);
+      font-weight: 900;
+    }
+
+    .clear-button {
+      min-height: 40px;
+      border: 1px solid var(--line);
+      border-radius: var(--radius);
+      color: var(--leaf-800);
+      background: var(--white);
+      font-weight: 900;
+    }
+
+    .copy-status {
+      min-height: 22px;
+      margin: 0;
+      color: var(--leaf-700);
+      font-size: 0.88rem;
+      font-weight: 900;
+      text-align: center;
+    }
+
+    .footer {
+      color: #dfeee3;
+      background: var(--leaf-900);
+    }
+
+    .footer-inner {
+      width: min(1160px, calc(100% - 32px));
+      margin: 0 auto;
+      display: grid;
+      grid-template-columns: 1.2fr 0.8fr;
+      gap: 20px;
+      padding: 34px 0;
+    }
+
+    .footer h2,
+    .footer p {
+      margin: 0;
+    }
+
+    .footer h2 {
+      color: var(--gold-500);
+      font-size: 1.35rem;
+    }
+
+    .footer p {
+      margin-top: 8px;
+      color: #c6dbc9;
+      font-weight: 700;
+    }
+
+    .drawer-overlay {
+      position: fixed;
+      inset: 0;
+      z-index: 40;
+      display: none;
+      background: rgba(6, 31, 21, 0.5);
+    }
+
+    .mobile-cart-bar {
+      position: fixed;
+      left: 12px;
+      right: 12px;
+      bottom: 12px;
+      z-index: 35;
+      display: none;
+      min-height: 52px;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      border: 0;
+      border-radius: var(--radius);
+      padding: 0 14px;
+      color: var(--white);
+      background: var(--leaf-800);
+      box-shadow: var(--shadow);
+      font-weight: 900;
+    }
+
+    @media (max-width: 980px) {
+      .main-nav {
+        display: none;
+      }
+
+      .site-header {
+        gap: 10px;
+      }
+
+      .shop-layout {
+        display: block;
+      }
+
+      .order-panel {
+        position: fixed;
+        top: 0;
+        right: 0;
+        bottom: 0;
+        z-index: 50;
+        width: min(420px, 94vw);
+        max-height: none;
+        border-radius: 0;
+        transform: translateX(105%);
+        transition: transform 0.22s ease;
+      }
+
+      body.cart-open {
+        overflow: hidden;
+      }
+
+      body.cart-open .order-panel {
+        transform: translateX(0);
+      }
+
+      body.cart-open .drawer-overlay {
+        display: block;
+      }
+
+      .close-cart {
+        display: grid;
+      }
+
+      body.has-cart .mobile-cart-bar {
+        display: flex;
+      }
+
+      .footer-inner,
+      .window-grid,
+      .quick-inner {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    @media (max-width: 640px) {
+      :root {
+        --header-h: 68px;
+      }
+
+      .top-strip {
+        font-size: 0.82rem;
+      }
+
+      .site-header {
+        padding-inline: 12px;
+      }
+
+      .brand img {
+        width: min(210px, 58vw);
+        height: 46px;
+      }
+
+      .cart-top-button {
+        min-width: 48px;
+        width: 48px;
+        padding: 0;
+      }
+
+      .cart-top-button .cart-text {
+        position: absolute;
+        width: 1px;
+        height: 1px;
+        overflow: hidden;
+        clip: rect(0 0 0 0);
+      }
+
+      .hero {
+        min-height: 390px;
+        padding: 34px 18px 24px;
+        background-position: center;
+      }
+
+      .hero h1 {
+        font-size: clamp(2.75rem, 14vw, 4rem);
+      }
+
+      .hero-copy {
+        font-size: 1rem;
+      }
+
+      .hero-actions,
+      .hero-badges {
+        margin-top: 18px;
+      }
+
+      .shop-toolbar {
+        grid-template-columns: 1fr;
+      }
+
+      .section-head {
+        display: grid;
+        align-items: start;
+      }
+
+      .product-grid {
+        grid-template-columns: repeat(auto-fill, minmax(168px, 1fr));
+        gap: 10px;
+      }
+
+      .product-card {
+        min-height: 372px;
+      }
+
+      .product-body,
+      .product-actions {
+        padding-inline: 10px;
+      }
+
+      .product-card h3 {
+        font-size: 0.96rem;
+      }
+
+      .price {
+        font-size: 1.25rem;
+      }
+
+      .store-window {
+        min-height: 235px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="top-strip">
+    <span><strong>วาสนาสมุนไพร</strong> คัดของดีสมุนไพรไทยจากแคตตาล็อกจริง</span>
+    <span>ราคาปลีก • ราคาชุด • ราคายกโหล</span>
+  </div>
+
+  <header class="site-header" id="top">
+    <a class="brand" href="#top" aria-label="วาสนาสมุนไพร">
+      <img src="assets/logo.svg" alt="วาสนาสมุนไพร">
+    </a>
+    <nav class="main-nav" aria-label="เมนูหลัก">
+      <a href="#products">สินค้า</a>
+      <a href="#showcase">หน้าร้าน</a>
+      <a href="#checkout">สั่งซื้อ</a>
+    </nav>
+    <button class="cart-top-button" type="button" data-open-cart aria-label="เปิดตะกร้า">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" aria-hidden="true">
+        <path d="M6 7h15l-2 9H8L6 7Z"/>
+        <path d="M6 7 5 3H2"/>
+        <path d="M9 20h.01M18 20h.01"/>
+      </svg>
+      <span class="cart-text">ตะกร้า</span>
+      <span class="cart-count" data-cart-count>0</span>
+    </button>
+  </header>
+
+  <main>
+    <section class="hero" aria-label="วาสนาสมุนไพร">
+      <div class="hero-inner">
+        <p class="kicker">ของดีสมุนไพรไทยครบในร้านเดียว</p>
+        <h1>วาสนาสมุนไพร</h1>
+        <p class="hero-copy">ยาหม่อง น้ำมันเหลือง ยาดม ลูกประคบ และสินค้าเพื่อดูแลคนในบ้าน เลือกง่าย เห็นราคาไว สั่งเป็นชุดได้ทันที</p>
+        <div class="hero-actions">
+          <a class="button button-primary" href="#products">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" aria-hidden="true">
+              <path d="M5 12h14"/>
+              <path d="m13 6 6 6-6 6"/>
+            </svg>
+            เลือกซื้อสินค้า
+          </a>
+          <a class="button button-secondary" href="#showcase">ดูหน้าร้าน</a>
+        </div>
+        <div class="hero-badges" aria-label="จุดเด่นร้าน">
+          <span data-total-products>135 รายการ</span>
+          <span>ราคาเริ่มต้น 20 บาท</span>
+          <span>มียาหม่อง น้ำมันเหลือง ลูกประคบ</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="quick-band" aria-label="หมวดเด่น">
+      <div class="quick-inner">
+        <a class="quick-item" href="#products" data-quick-category="ยาหม่อง">
+          <b>ยาหม่อง</b>
+          <span>สูตรไพล เสลดพังพอน ลำไย และวังว่าน</span>
+        </a>
+        <a class="quick-item" href="#products" data-quick-category="น้ำมันสมุนไพร">
+          <b>น้ำมันเหลือง/น้ำมันเขียว</b>
+          <span>ขนาดเล็ก พกง่าย ถึงขวดใหญ่</span>
+        </a>
+        <a class="quick-item" href="#products" data-quick-category="ยาดม">
+          <b>ยาดมสมุนไพร</b>
+          <span>หงส์ไทย หงส์คู่ และสูตรยอดนิยม</span>
+        </a>
+        <a class="quick-item" href="#products" data-quick-category="ลูกประคบ">
+          <b>ลูกประคบ</b>
+          <span>สด แห้ง สำหรับจัดชุดดูแลสุขภาพ</span>
+        </a>
+      </div>
+    </section>
+
+    <section class="window-band" id="showcase">
+      <div class="section">
+        <div class="section-head">
+          <div>
+            <p class="section-eyebrow">หน้าต่างร้าน</p>
+            <h2>รูปจริงจากสินค้าหน้าร้าน</h2>
+          </div>
+          <span class="source-pill">ภาพสินค้าจริง</span>
+        </div>
+        <div class="window-grid">
+          <figure class="store-window">
+            <img src="assets/showcase-1.jpg" alt="ชั้นสินค้า สมุนไพร ยาหม่อง และยาดม">
+            <figcaption>สมุนไพรไทยครบชั้น <span>พร้อมจัดชุด</span></figcaption>
+          </figure>
+          <figure class="store-window">
+            <img src="assets/showcase-2.jpg" alt="สินค้าแนวยาหม่อง น้ำมัน และยาดม">
+            <figcaption>ยาหม่องและน้ำมัน <span>หลายขนาด</span></figcaption>
+          </figure>
+          <figure class="store-window">
+            <img src="assets/showcase-3.jpg" alt="สินค้าแนวลูกประคบและสมุนไพร">
+            <figcaption>ลูกประคบและของใช้สมุนไพร <span>ราคาดี</span></figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="products">
+      <div class="section-head">
+        <div>
+          <p class="section-eyebrow">แคตตาล็อก</p>
+          <h2>เลือกสินค้าแล้วใส่ตะกร้า</h2>
+        </div>
+        <span class="source-pill" data-source-pill>จากไฟล์แคตตาล็อก.xlsx</span>
+      </div>
+
+      <div class="shop-layout">
+        <div class="catalog-area">
+          <div class="shop-toolbar">
+            <label class="search-box" for="searchInput">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" aria-hidden="true">
+                <circle cx="11" cy="11" r="7"/>
+                <path d="m16.5 16.5 4 4"/>
+              </svg>
+              <input id="searchInput" type="search" placeholder="ค้นหายาหม่อง น้ำมันเหลือง ลูกประคบ">
+            </label>
+            <select class="sort-select" id="sortSelect" aria-label="เรียงสินค้า">
+              <option value="featured">สินค้าแนะนำ</option>
+              <option value="priceAsc">ราคาน้อยไปมาก</option>
+              <option value="priceDesc">ราคามากไปน้อย</option>
+              <option value="name">ชื่อสินค้า</option>
+            </select>
+          </div>
+          <div class="category-filters" id="categoryFilters" aria-label="ตัวกรองหมวดสินค้า"></div>
+          <p class="result-line" id="resultLine"></p>
+          <div class="product-grid" id="productGrid"></div>
+        </div>
+
+        <aside class="order-panel" id="checkout" aria-label="ตะกร้าสินค้า">
+          <div class="order-head">
+            <h2>ตะกร้าสินค้า</h2>
+            <button class="close-cart" type="button" data-close-cart aria-label="ปิดตะกร้า">×</button>
+          </div>
+          <div class="customer-box">
+            <label class="field">
+              <span>ชื่อผู้สั่ง</span>
+              <input id="customerName" type="text" autocomplete="name">
+            </label>
+            <label class="field">
+              <span>เบอร์โทร / LINE</span>
+              <input id="customerPhone" type="text" autocomplete="tel">
+            </label>
+            <label class="field">
+              <span>ที่อยู่ / หมายเหตุ</span>
+              <textarea id="customerNote"></textarea>
+            </label>
+          </div>
+          <div class="cart-items" id="cartItems"></div>
+          <div class="cart-summary">
+            <div class="summary-row">
+              <span>รวมสินค้า</span>
+              <strong id="cartTotal">฿0</strong>
+            </div>
+            <p class="quote-note" id="quoteNote"></p>
+          </div>
+          <div class="order-actions">
+            <button class="copy-button" type="button" id="copyOrder">คัดลอกออร์เดอร์</button>
+            <button class="clear-button" type="button" id="clearCart">ล้างตะกร้า</button>
+            <p class="copy-status" id="copyStatus" aria-live="polite"></p>
+          </div>
+        </aside>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="footer-inner">
+      <div>
+        <h2>วาสนาสมุนไพร</h2>
+        <p>ร้านสมุนไพรออนไลน์พร้อมรายการสินค้า 135 รายการจากแคตตาล็อกจริง</p>
+      </div>
+      <p>ยาหม่อง • น้ำมันเหลือง • ยาดม • ลูกประคบ • สมุนไพรไทย</p>
+    </div>
+  </footer>
+
+  <button class="mobile-cart-bar" type="button" data-open-cart>
+    <span>ตะกร้า</span>
+    <span><span data-cart-count>0</span> รายการ • <span data-mobile-total>฿0</span></span>
+  </button>
+  <div class="drawer-overlay" data-close-cart></div>
+
+  <script src="catalog-data.js"></script>
+  <script>
+    (function () {
+      const products = Array.isArray(window.CATALOG_PRODUCTS) ? window.CATALOG_PRODUCTS : [];
+      const meta = window.CATALOG_META || {};
+      const storageKey = "wasana-herb-cart-v1";
+      const els = {
+        categoryFilters: document.getElementById("categoryFilters"),
+        productGrid: document.getElementById("productGrid"),
+        resultLine: document.getElementById("resultLine"),
+        searchInput: document.getElementById("searchInput"),
+        sortSelect: document.getElementById("sortSelect"),
+        cartItems: document.getElementById("cartItems"),
+        cartTotal: document.getElementById("cartTotal"),
+        quoteNote: document.getElementById("quoteNote"),
+        copyOrder: document.getElementById("copyOrder"),
+        clearCart: document.getElementById("clearCart"),
+        copyStatus: document.getElementById("copyStatus"),
+        customerName: document.getElementById("customerName"),
+        customerPhone: document.getElementById("customerPhone"),
+        customerNote: document.getElementById("customerNote")
+      };
+
+      const state = {
+        query: "",
+        category: "ทั้งหมด",
+        sort: "featured",
+        cart: loadCart()
+      };
+
+      function escapeHtml(value) {
+        return String(value || "")
+          .replace(/&/g, "&amp;")
+          .replace(/</g, "&lt;")
+          .replace(/>/g, "&gt;")
+          .replace(/"/g, "&quot;")
+          .replace(/'/g, "&#039;");
+      }
+
+      function formatMoney(value) {
+        if (typeof value !== "number" || Number.isNaN(value)) return "สอบถามราคา";
+        return "฿" + value.toLocaleString("th-TH", { maximumFractionDigits: 0 });
+      }
+
+      function loadCart() {
+        try {
+          const parsed = JSON.parse(localStorage.getItem(storageKey) || "{}");
+          return parsed && typeof parsed === "object" ? parsed : {};
+        } catch (error) {
+          return {};
+        }
+      }
+
+      function saveCart() {
+        localStorage.setItem(storageKey, JSON.stringify(state.cart));
+      }
+
+      function isFeatured(product) {
+        return /หงส์ไทย|ลูกประคบ|น้ำมันเหลือง|วังว่าน|วังพรม|แม่กุหลาบ|ยาดม/.test(product.name);
+      }
+
+      function productMatches(product) {
+        const text = `${product.name} ${product.category}`.toLowerCase();
+        const query = state.query.trim().toLowerCase();
+        const categoryOk = state.category === "ทั้งหมด" || product.category === state.category;
+        return categoryOk && (!query || text.includes(query));
+      }
+
+      function sortProducts(list) {
+        const copy = list.slice();
+        if (state.sort === "priceAsc") {
+          copy.sort((a, b) => (a.price ?? 999999) - (b.price ?? 999999));
+        } else if (state.sort === "priceDesc") {
+          copy.sort((a, b) => (b.price ?? -1) - (a.price ?? -1));
+        } else if (state.sort === "name") {
+          copy.sort((a, b) => a.name.localeCompare(b.name, "th"));
+        } else {
+          copy.sort((a, b) => Number(isFeatured(b)) - Number(isFeatured(a)) || (a.price ?? 999999) - (b.price ?? 999999));
+        }
+        return copy;
+      }
+
+      function placeholderMarkup(product) {
+        return `
+          <div class="product-placeholder">
+            <div>
+              <div class="placeholder-mark">ว</div>
+              <div style="margin-top:8px">${escapeHtml(product.category || "สมุนไพรไทย")}</div>
+            </div>
+          </div>
+        `;
+      }
+
+      function productImageMarkup(product) {
+        if (!product.image) return placeholderMarkup(product);
+        return `<img src="${escapeHtml(product.image)}" alt="${escapeHtml(product.name)}" loading="lazy">`;
+      }
+
+      function renderCategories() {
+        const categories = ["ทั้งหมด", ...Array.from(new Set(products.map((p) => p.category))).sort((a, b) => a.localeCompare(b, "th"))];
+        els.categoryFilters.innerHTML = categories.map((category) => {
+          const count = category === "ทั้งหมด" ? products.length : products.filter((p) => p.category === category).length;
+          return `<button class="filter-chip" type="button" data-category="${escapeHtml(category)}" aria-pressed="${category === state.category}">${escapeHtml(category)} ${count}</button>`;
+        }).join("");
+      }
+
+      function renderProducts() {
+        const visible = sortProducts(products.filter(productMatches));
+        els.resultLine.textContent = `พบ ${visible.length.toLocaleString("th-TH")} รายการ`;
+        els.productGrid.innerHTML = visible.map((product) => {
+          const pack = [
+            product.pack3 ? `<span>3 ชิ้น ${formatMoney(product.pack3)}</span>` : "",
+            product.pack12 ? `<span>ยกโหล ${formatMoney(product.pack12)}</span>` : ""
+          ].join("");
+          const price = typeof product.price === "number"
+            ? `<span class="price">${formatMoney(product.price)}</span><span>ต่อชิ้น</span>`
+            : `<span class="ask-price">สอบถามราคา</span>`;
+          return `
+            <article class="product-card">
+              <div class="product-media" data-fallback="${escapeHtml(product.category)}">
+                ${productImageMarkup(product)}
+              </div>
+              <div class="product-body">
+                <span class="category-tag">${escapeHtml(product.category)}</span>
+                <h3>${escapeHtml(product.name)}</h3>
+                <div class="price-row">${price}</div>
+                <div class="pack-list">${pack}</div>
+              </div>
+              <div class="product-actions">
+                <button class="add-button" type="button" data-add="${escapeHtml(product.id)}">+ เพิ่มลงตะกร้า</button>
+              </div>
+            </article>
+          `;
+        }).join("");
+
+        els.productGrid.querySelectorAll(".product-media img").forEach((img) => {
+          img.addEventListener("error", () => {
+            const box = img.closest(".product-media");
+            box.innerHTML = placeholderMarkup({ category: box.dataset.fallback });
+          }, { once: true });
+        });
+      }
+
+      function getCartEntries() {
+        return Object.entries(state.cart)
+          .map(([id, qty]) => ({ product: products.find((item) => item.id === id), qty }))
+          .filter((entry) => entry.product && entry.qty > 0);
+      }
+
+      function addToCart(id) {
+        state.cart[id] = (state.cart[id] || 0) + 1;
+        saveCart();
+        renderCart();
+      }
+
+      function changeQty(id, delta) {
+        const next = (state.cart[id] || 0) + delta;
+        if (next <= 0) {
+          delete state.cart[id];
+        } else {
+          state.cart[id] = next;
+        }
+        saveCart();
+        renderCart();
+      }
+
+      function cartTotals(entries) {
+        return entries.reduce((acc, entry) => {
+          const price = entry.product.price;
+          acc.qty += entry.qty;
+          if (typeof price === "number") acc.total += price * entry.qty;
+          else acc.quote += entry.qty;
+          return acc;
+        }, { qty: 0, total: 0, quote: 0 });
+      }
+
+      function renderCart() {
+        const entries = getCartEntries();
+        const totals = cartTotals(entries);
+        if (!entries.length) {
+          els.cartItems.innerHTML = `<div class="empty-cart">ยังไม่มีสินค้าในตะกร้า</div>`;
+        } else {
+          els.cartItems.innerHTML = entries.map(({ product, qty }) => {
+            const lineTotal = typeof product.price === "number" ? formatMoney(product.price * qty) : "สอบถามราคา";
+            return `
+              <div class="cart-item">
+                <div>
+                  <h3>${escapeHtml(product.name)}</h3>
+                  <small>${qty} × ${formatMoney(product.price)} = ${lineTotal}</small>
+                </div>
+                <div class="qty-control" aria-label="จำนวนสินค้า">
+                  <button type="button" data-qty="${escapeHtml(product.id)}" data-delta="-1">−</button>
+                  <span>${qty}</span>
+                  <button type="button" data-qty="${escapeHtml(product.id)}" data-delta="1">+</button>
+                </div>
+              </div>
+            `;
+          }).join("");
+        }
+        els.cartTotal.textContent = formatMoney(totals.total);
+        els.quoteNote.textContent = totals.quote ? `มี ${totals.quote.toLocaleString("th-TH")} รายการรอสอบถามราคา` : "";
+        document.querySelectorAll("[data-cart-count]").forEach((node) => {
+          node.textContent = totals.qty.toLocaleString("th-TH");
+        });
+        document.querySelectorAll("[data-mobile-total]").forEach((node) => {
+          node.textContent = formatMoney(totals.total);
+        });
+        document.body.classList.toggle("has-cart", totals.qty > 0);
+      }
+
+      function buildOrderText() {
+        const entries = getCartEntries();
+        const totals = cartTotals(entries);
+        const lines = entries.map(({ product, qty }, index) => {
+          const priceText = formatMoney(product.price);
+          const lineTotal = typeof product.price === "number" ? formatMoney(product.price * qty) : "สอบถามราคา";
+          return `${index + 1}. ${product.name} x ${qty} (${priceText}) = ${lineTotal}`;
+        });
+        return [
+          "สวัสดีค่ะ สนใจสั่งซื้อสินค้าจากวาสนาสมุนไพร",
+          ...lines,
+          `รวมสินค้า: ${formatMoney(totals.total)}`,
+          totals.quote ? `รายการสอบถามราคา: ${totals.quote}` : "",
+          `ชื่อผู้สั่ง: ${els.customerName.value.trim()}`,
+          `เบอร์โทร / LINE: ${els.customerPhone.value.trim()}`,
+          `ที่อยู่ / หมายเหตุ: ${els.customerNote.value.trim()}`
+        ].filter(Boolean).join("\n");
+      }
+
+      async function copyOrder() {
+        const text = buildOrderText();
+        if (!getCartEntries().length) {
+          els.copyStatus.textContent = "ยังไม่มีสินค้าในตะกร้า";
+          return;
+        }
+        try {
+          if (navigator.clipboard && window.isSecureContext) {
+            await navigator.clipboard.writeText(text);
+          } else {
+            const textarea = document.createElement("textarea");
+            textarea.value = text;
+            textarea.setAttribute("readonly", "");
+            textarea.style.position = "fixed";
+            textarea.style.opacity = "0";
+            document.body.appendChild(textarea);
+            textarea.select();
+            document.execCommand("copy");
+            textarea.remove();
+          }
+          els.copyStatus.textContent = "คัดลอกออร์เดอร์แล้ว";
+        } catch (error) {
+          els.copyStatus.textContent = "คัดลอกไม่สำเร็จ";
+        }
+      }
+
+      function openCart() {
+        document.body.classList.add("cart-open");
+      }
+
+      function closeCart() {
+        document.body.classList.remove("cart-open");
+      }
+
+      function bindEvents() {
+        els.searchInput.addEventListener("input", (event) => {
+          state.query = event.target.value;
+          renderProducts();
+        });
+        els.sortSelect.addEventListener("change", (event) => {
+          state.sort = event.target.value;
+          renderProducts();
+        });
+        els.categoryFilters.addEventListener("click", (event) => {
+          const button = event.target.closest("[data-category]");
+          if (!button) return;
+          state.category = button.dataset.category;
+          renderCategories();
+          renderProducts();
+        });
+        document.querySelectorAll("[data-quick-category]").forEach((link) => {
+          link.addEventListener("click", () => {
+            state.category = link.dataset.quickCategory;
+            renderCategories();
+            renderProducts();
+          });
+        });
+        els.productGrid.addEventListener("click", (event) => {
+          const button = event.target.closest("[data-add]");
+          if (!button) return;
+          addToCart(button.dataset.add);
+          button.textContent = "เพิ่มแล้ว";
+          window.setTimeout(() => {
+            button.textContent = "+ เพิ่มลงตะกร้า";
+          }, 850);
+        });
+        els.cartItems.addEventListener("click", (event) => {
+          const button = event.target.closest("[data-qty]");
+          if (!button) return;
+          changeQty(button.dataset.qty, Number(button.dataset.delta));
+        });
+        els.copyOrder.addEventListener("click", copyOrder);
+        els.clearCart.addEventListener("click", () => {
+          state.cart = {};
+          saveCart();
+          renderCart();
+        });
+        document.querySelectorAll("[data-open-cart]").forEach((button) => button.addEventListener("click", openCart));
+        document.querySelectorAll("[data-close-cart]").forEach((button) => button.addEventListener("click", closeCart));
+        document.addEventListener("keydown", (event) => {
+          if (event.key === "Escape") closeCart();
+        });
+      }
+
+      function initMeta() {
+        document.querySelectorAll("[data-total-products]").forEach((node) => {
+          node.textContent = `${(meta.productCount || products.length).toLocaleString("th-TH")} รายการ`;
+        });
+        const pill = document.querySelector("[data-source-pill]");
+        if (pill && meta.source) {
+          pill.textContent = `จากไฟล์ ${meta.source}`;
+        }
+      }
+
+      initMeta();
+      renderCategories();
+      renderProducts();
+      renderCart();
+      bindEvents();
+    })();
+  </script>
+</body>
+</html>
